@@ -1,0 +1,9 @@
+
+        *{text-align:center;  margin:auto;  font-size:2.5vw;  }
+       body{background-color:moccasin; color:maroon;}
+
+       .nav {background-color:maroon;}
+       .nav a {color:moccasin;  text-decoration:none; margin:0 20px;}
+       .card { width: 65%;  margin-top: 40px;  padding: 40px;
+          background: white; border-radius: 25px; 
+       box-shadow: 0 15px 35px rgba(0, 0, 128, 0.25);}
